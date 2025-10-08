@@ -1,1 +1,1 @@
-Welcome to the digabi2-bootc wiki!
+* [Dual Boot Installation](Dual-Boot-Installation)
